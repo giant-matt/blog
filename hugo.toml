@@ -1,0 +1,39 @@
+baseURL = 'https://giant-matt.github.io/blog/'
+languageCode = 'ko-kr'
+title = "Giant Matt's Blog"
+theme = 'PaperMod'
+paginate = 10
+
+[params]
+  env = "production"
+  description = "Giant Matt의 블로그"
+  author = "Giant Matt"
+  showReadingTime = true
+  showShareButtons = true
+  showPostNavLinks = true
+  showBreadCrumbs = true
+  showCodeCopyButtons = true
+  ShowToc = true
+  TocOpen = false
+
+  [params.homeInfoParams]
+    Title = "Giant Matt's Blog"
+    Content = "환영합니다!"
+
+  [[params.socialIcons]]
+    name = "github"
+    url = "https://github.com/giant-matt"
+
+[outputs]
+  home = ["HTML", "RSS", "JSON"]
+
+[markup]
+  [markup.highlight]
+    style = "monokai"
+    lineNos = true
+
+[sitemap]
+  changeFreq = "weekly"
+  priority = 0.5
+
+enableRobotsTXT = true

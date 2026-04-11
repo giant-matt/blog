@@ -3,7 +3,7 @@ title: "클로드(Claude)가 뭐야? — ChatGPT만 알던 내가 갈아탄 이�
 date: 2026-04-11
 draft: false
 tags: ["AI", "Claude", "ChatGPT", "초보"]
-categories: ["클로드 기초"]
+categories: ["Claude"]
 description: "AI 챗봇 클로드를 처음 들어본 사람을 위한 쉬운 소개. ChatGPT와 뭐가 다른지, 무료로 쓸 수 있는지 정리했습니다."
 ---
 

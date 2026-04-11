@@ -37,3 +37,23 @@ paginate = 10
   priority = 0.5
 
 enableRobotsTXT = true
+
+[[menu.main]]
+  name = "홈"
+  url = "/"
+  weight = 1
+
+[[menu.main]]
+  name = "글 목록"
+  url = "/posts/"
+  weight = 2
+
+[[menu.main]]
+  name = "카테고리"
+  url = "/categories/"
+  weight = 3
+
+[[menu.main]]
+  name = "검색"
+  url = "/search/"
+  weight = 4

@@ -1,6 +1,6 @@
 baseURL = 'https://giant-matt.github.io/blog/'
 languageCode = 'ko-kr'
-title = "AI 써먹기"
+title = "AI 쌈싸먹기"
 theme = 'PaperMod'
 paginate = 10
 
@@ -17,7 +17,7 @@ paginate = 10
   TocOpen = false
 
   [params.homeInfoParams]
-    Title = "AI 써먹기"
+    Title = "AI 쌈싸먹기"
     Content = "직장인을 위한 AI 활용 가이드 — 코딩 없이 업무에 AI 써먹는 법"
 
   [[params.socialIcons]]

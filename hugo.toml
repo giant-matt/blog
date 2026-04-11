@@ -4,6 +4,10 @@ title = "AI 쌈싸먹기"
 theme = 'PaperMod'
 paginate = 10
 
+[services]
+  [services.googleAnalytics]
+    ID = "G-B9LKW91F2F"
+
 [params]
   env = "production"
   description = "직장인을 위한 AI 활용 가이드 — 코딩 없이 업무에 AI 써먹는 법"
